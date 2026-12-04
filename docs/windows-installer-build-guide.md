@@ -134,7 +134,7 @@ For repeatable public builds, prefer the full commit SHA. Do not use a shortened
 The current known-good WUM source revision is:
 
 ```text
-5acc1725f89eeb6241886509726c94ac180bb72e
+300fa246ff5f768f0d8fb6abedd3f321a655cfaf
 ```
 
 ## Where installed data is stored
@@ -205,7 +205,7 @@ The first combined installer was built from:
 ```text
 GMonster source: installer branch
 Installer version: 2.2.0
-WUM source: 5acc1725f89eeb6241886509726c94ac180bb72e
+WUM source: 300fa246ff5f768f0d8fb6abedd3f321a655cfaf
 ```
 
 Its Actions artifact is named `GMonster-2.2.0-Setup`.

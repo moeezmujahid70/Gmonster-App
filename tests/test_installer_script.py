@@ -27,8 +27,8 @@ class InstallerScriptTest(unittest.TestCase):
             ".github/workflows/release-windows-installer.yml"
         ).read_text(encoding="utf-8")
 
-        self.assertIn("default: 5acc1725f89eeb6241886509726c94ac180bb72e", workflow)
-        self.assertIn("|| '5acc1725f89eeb6241886509726c94ac180bb72e'", workflow)
+        self.assertIn("default: 300fa246ff5f768f0d8fb6abedd3f321a655cfaf", workflow)
+        self.assertIn("|| '300fa246ff5f768f0d8fb6abedd3f321a655cfaf'", workflow)
 
     def test_installer_branch_push_uses_the_application_version(self):
         workflow = Path(
